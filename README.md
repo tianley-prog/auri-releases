@@ -1,33 +1,56 @@
-# Auri for Mac
+# Auri for Mac · Early Access
 
 Auri catches the to-dos that pop into your head, sorts them out for you on your own Mac, and reminds you on time.
 
-**[Download the latest Auri for Mac](https://github.com/tianley-prog/auri-releases/releases/latest/download/Auri.dmg)** · [All versions](https://github.com/tianley-prog/auri-releases/releases)
+## Download
 
-Requires a Mac with Apple silicon (M1 or later) and macOS 14 Sonoma or later.
+**[⬇ Download Auri for Mac](https://github.com/tianley-prog/auri-releases/releases/latest/download/Auri.dmg)**
 
-## Install
+| | |
+|---|---|
+| Version | 0.1.0 (early access) |
+| Released | Dec 2, 2026 |
+| File | `Auri.dmg`, 21 MB |
+| Requires | A Mac with Apple silicon (M1 or later), macOS 14 Sonoma or later |
+| SHA-256 | `a3b96181c56b63e23da51cfc0fa9748c4be19ab85b4104263b2bf13a854b66d0` |
 
-1. Open `Auri.dmg` and drag **Auri** into **Applications**.
-2. Open Auri from Applications.
+[All versions and what changed](https://github.com/tianley-prog/auri-releases/releases)
 
-Auri is not notarized by Apple yet, so the first time you open it macOS says it cannot verify the developer:
+## Install, step by step
 
-- **macOS 15 Sequoia or later:** click **Done**, open **System Settings › Privacy & Security**, scroll down and click **Open Anyway** next to “Auri was blocked”, then confirm.
-- **macOS 14 Sonoma:** Control-click Auri in Applications, choose **Open**, then click **Open**.
+Auri is currently going through Apple's notarization process. Until it is notarized, macOS asks you to confirm the first time you open it. This is the standard macOS message for any app that has not been notarized yet. You only do it once, and it takes about a minute.
 
-You only do this once. Notarized versions will open with a double-click.
+**1. Download.** Click **Download Auri for Mac** above. `Auri.dmg` goes to your Downloads folder.
 
-## Check the download (optional)
+**2. Copy Auri to Applications.** Double-click `Auri.dmg`. In the window that opens, drag **Auri** onto the **Applications** folder beside it. Then eject the Auri disk (the ⏏ next to it in Finder's sidebar).
 
-Each release lists the SHA-256 of `Auri.dmg`. In Terminal:
+**3. Open Auri.** Open your **Applications** folder and double-click **Auri**.
 
-```
-shasum -a 256 ~/Downloads/Auri.dmg
-```
+**4. Confirm it the first time.**
 
-The result should match the one on the release page.
+On **macOS 15 Sequoia or later**:
 
-## Privacy
+1. A message says Apple could not verify “Auri”. Click **Done** (not Move to Trash).
+2. Open **System Settings** (Apple menu › System Settings) and click **Privacy & Security** in the sidebar.
+3. Scroll down to **Security**. Next to “Auri” was blocked to protect your Mac, click **Open Anyway**.
+4. Click **Open Anyway** again in the message that appears, then enter your Mac's password or use Touch ID.
 
-Auri's AI runs on your Mac. No account, no tracking. It goes online only for the weather and for model downloads you agree to.
+On **macOS 14 Sonoma**:
+
+1. In Applications, Control-click (or right-click) **Auri** and choose **Open**.
+2. Click **Open** in the message that appears.
+
+Auri opens, and from now on it opens like any other app. Apple's own guide to these steps: [Open a Mac app from an unknown developer](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac).
+
+**5. Voice input (optional).** The first time you press the microphone, macOS asks to let Auri use the microphone and speech recognition. Click **Allow** to talk to Auri; typing works without it.
+
+## Is Auri safe to install?
+
+Yes. Here is exactly what Auri does on your Mac:
+
+- **Signed, and unchanged since it was built.** Auri is code-signed. You can check that your download is the exact file published here: in Terminal, run `shasum -a 256 ~/Downloads/Auri.dmg` and compare the result with the SHA-256 above.
+- **Your notes stay on your Mac.** Auri's AI runs on your own computer: Apple's on-device model, or an open model you choose to download. Your notes and to-dos are never sent anywhere.
+- **No account, no tracking, no ads.** Auri sends no data about you or how you use it.
+- **Online for two things only.** The weather for the city you choose (Open-Meteo), and a model file when you agree to download one (Hugging Face).
+- **Few permissions.** Only the microphone and speech recognition, and only when you use voice input. Auri never asks for screen recording, accessibility, your files, contacts or location.
+- **Leaves nothing behind.** Settings › General › **Uninstall Auri…** removes Auri and everything it saved on your Mac.
