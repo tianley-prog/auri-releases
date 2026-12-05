@@ -12,7 +12,7 @@ Auri catches the to-dos that pop into your head, sorts them out for you on your 
 | Released | Dec 2, 2026 |
 | File | `Auri.dmg`, 22 MB |
 | Requires | A Mac with Apple silicon (M1 or later), macOS 14 Sonoma or later |
-| SHA-256 | `3064b848031e76f33aaefaf50e3cb604b493acba43d7584a2fe20e5d88376fd3` |
+| SHA-256 | `476b6620e95ccdb82d7cce036e989a521b502c6f5f5d0632fa8e4b7ea7170348` |
 
 [All versions and what changed](https://github.com/tianley-prog/auri-releases/releases)
 
@@ -30,7 +30,7 @@ Auri is currently going through Apple's notarization process. Until it is notari
 
 On **macOS 15 Sequoia or later**:
 
-1. A message says Apple could not verify “Auri” is free of malware, with two buttons. Click **Done**, not Move to Trash. (If this message appears when you open `Auri.dmg` instead, the same steps open it.)
+1. A message says Apple could not verify “Auri” is free of malware, with two buttons. **Click Done, not Move to Trash.** (If this message appears when you open `Auri.dmg` instead, the same steps open it.)
 2. Open **System Settings** (Apple menu › System Settings) and click **Privacy & Security** in the sidebar.
 3. Scroll down to **Security**. Next to “Auri” was blocked to protect your Mac, click **Open Anyway**. (It shows for about an hour after the message.)
 4. Click **Open Anyway** again in the message that appears, then enter your Mac's password or use Touch ID.
