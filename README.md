@@ -10,9 +10,9 @@ Auri catches the to-dos that pop into your head, sorts them out for you on your 
 |---|---|
 | Version | 0.1.0 (early access) |
 | Released | Dec 2, 2026 |
-| File | `Auri.dmg`, 21 MB |
+| File | `Auri.dmg`, 22 MB |
 | Requires | A Mac with Apple silicon (M1 or later), macOS 14 Sonoma or later |
-| SHA-256 | `e2d91a8a6762fc99019c3963a936d463b777c5b4cca1206e2f7e87c33b92c746` |
+| SHA-256 | `3064b848031e76f33aaefaf50e3cb604b493acba43d7584a2fe20e5d88376fd3` |
 
 [All versions and what changed](https://github.com/tianley-prog/auri-releases/releases)
 
