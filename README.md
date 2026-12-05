@@ -12,7 +12,7 @@ Auri catches the to-dos that pop into your head, sorts them out for you on your 
 | Released | Dec 2, 2026 |
 | File | `Auri.dmg`, 22 MB |
 | Requires | A Mac with Apple silicon (M1 or later), macOS 14 Sonoma or later |
-| SHA-256 | `476b6620e95ccdb82d7cce036e989a521b502c6f5f5d0632fa8e4b7ea7170348` |
+| SHA-256 | `12a7b78647040b25adad8bce0aabd6d73ae3b479610b0c0a42dfa8fe90bd4f31` |
 
 [All versions and what changed](https://github.com/tianley-prog/auri-releases/releases)
 
