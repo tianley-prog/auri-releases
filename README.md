@@ -1,57 +1,71 @@
-# Auri for Mac · Early Access
+# Auri for Mac
 
-Auri catches the to-dos that pop into your head, sorts them out for you on your own Mac, and reminds you on time.
-
-## Download
+A to-do assistant that lives on your desktop. Tell Auri what you need to do, and she turns it into a clear task list and reminds you on time.
 
 **[⬇ Download Auri for Mac](https://github.com/tianley-prog/auri-releases/releases/latest/download/Auri.dmg)**
 
 | | |
 |---|---|
-| Version | 0.1.0 (early access) |
-| Released | Dec 2, 2026 |
+| Version | 1.0.0 |
+| Released | Dec 30, 2026 |
 | File | `Auri.dmg`, 22 MB |
 | Requires | A Mac with Apple silicon (M1 or later), macOS 14 Sonoma or later |
-| SHA-256 | `d2a99b3ba6843837877930731be7660233260335f2a6ae82ffdefc502dffa747` |
+| SHA-256 | `e9d596abac719ecaa65e89fc3514116622dea7bea2a9d48c2d45580f7ade0951` |
 
-[All versions and what changed](https://github.com/tianley-prog/auri-releases/releases)
+[All versions](https://github.com/tianley-prog/auri-releases/releases)
 
-## Install, step by step
+## What Auri does
 
-Auri is currently going through Apple's notarization process. Until it is notarized, macOS asks you to confirm the first time you open it. This is the standard macOS message for any app that has not been notarized yet. You only do it once, and it takes about a minute.
+- **Capture:** Type or say a to-do. Auri rewrites it into a short, easy-to-read to-do.
+- **Organize:** Your to-dos go into one list, sorted by category and due time.
+- **Remind:** Auri reminds you before each deadline. You choose how early.
+- **Light and private:** Auri is a small app that uses almost no CPU. Its AI runs on your Mac, so your to-dos never leave your computer.
 
-**1. Download.** Click **Download Auri for Mac** above. `Auri.dmg` goes to your Downloads folder.
+## Install
 
-**2. Copy Auri to Applications.** Double-click `Auri.dmg`. In the window that opens, drag **Auri** onto the **Applications** folder beside it. Then eject the Auri disk (the ⏏ next to it in Finder's sidebar).
+1. Open `Auri.dmg` and drag **Auri** into **Applications**.
+2. Open **Auri** from Applications. When macOS asks, click **Open**.
 
-**3. Open Auri.** Open your **Applications** folder and double-click **Auri**.
+## Set up voice input
 
-**4. Confirm it the first time.**
+- **macOS 26 or later:** Click the microphone in Auri, then click **Allow** when macOS asks for access.
+- **macOS 14 or 15:** Turn on Dictation first.
+  1. Open **System Settings** and click **Keyboard** in the sidebar.
+  2. Scroll down to **Dictation** and turn it on. If macOS asks, click **Enable**.
+  3. Return to Auri, click the microphone, then click **Allow** when macOS asks for access.
 
-On **macOS 15 Sequoia or later**:
+  (If you use the Universal Local model, voice input works without Dictation.)
 
-1. A message says Apple could not verify “Auri” is free of malware, with two buttons. **Click Done, not Move to Trash.** (If this message appears when you open `Auri.dmg` instead, the same steps open it.)
-2. Next: Please open **System Settings** (Apple menu › System Settings) and click **Privacy & Security** in the sidebar.
-3. Scroll down to **Security**. Next to “Auri” was blocked to protect your Mac, click **Open Anyway**. (It shows for about an hour after the message.)
-4. Click **Open Anyway** again in the message that appears, then enter your Mac's password or use Touch ID.
-5. Double-click **Auri** again to start it.
+## Choose an AI model
 
-On **macOS 14 Sonoma**:
+| | Apple Local | Universal Local |
+|---|---|---|
+| Requires | macOS 26 or later | macOS 14 or later |
+| Setup | Turn on Apple Intelligence | Download in Auri (1.9–3.3 GB) |
+| Models | Apple's built-in AI | Qwen and Whisper |
 
-1. In Applications, Control-click (or right-click) **Auri** and choose **Open**.
-2. Click **Open** in the message that appears.
+To download or switch, click Auri's menu bar icon and choose **AI Model**. For Universal Local, choose **Standard** for accuracy, or **Lite** for a Mac with 8 GB of memory.
 
-Auri opens, and from now on it opens like any other app. Apple's own guide to these steps: [Open a Mac app from an unknown developer](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac).
+## How to use
 
-**5. Voice input (optional).** The first time you press the microphone, macOS asks to let Auri use the microphone and speech recognition. Click **Allow** to talk to Auri; typing works without it.
+- **Open Auri:** Double-click the jellyfish, or press **Control-Option-P** from anywhere.
+- **Add a to-do:** Type or speak, for example "send the report to Jen by Friday 3 pm". Check what Auri wrote, then click **Save**.
+- **Open your list:** Right-click Auri and choose **Open To-Do List**. Edit, complete or delete to-dos there.
+- **Set reminders:** Go to Settings › Reminders to choose alert times, sound and volume.
+- **Pause reminders:** Right-click Auri and choose **Sleep**. Wake her from the menu bar icon.
 
-## Is Auri safe to install?
+## Update
 
-Yes. Here is exactly what Auri does on your Mac:
+Quit Auri, open the new `Auri.dmg`, and drag **Auri** into **Applications** again. Click **Replace**. Your to-dos and settings stay.
 
-- **Signed, and unchanged since it was built.** Auri is code-signed. You can check that your download is the exact file published here: in Terminal, run `shasum -a 256 ~/Downloads/Auri.dmg` and compare the result with the SHA-256 above.
-- **Your notes stay on your Mac.** Auri's AI runs on your own computer: Apple's on-device model, or an open model you choose to download. Your notes and to-dos are never sent anywhere.
-- **No account, no tracking, no ads.** Auri sends no data about you or how you use it.
-- **Online for two things only.** The weather for the city you choose (Open-Meteo), and a model file when you agree to download one (Hugging Face).
-- **Few permissions.** Only the microphone and speech recognition, and only when you use voice input. Auri never asks for screen recording, accessibility, your files, contacts or location.
-- **Leaves nothing behind.** Settings › General › **Uninstall Auri…** removes Auri and everything it saved on your Mac.
+## Is Auri safe?
+
+- **Signed and notarized by Apple:** Auri is verified by Apple.
+- **Your to-dos stay on your Mac:** Auri uses local AI running on your computer, and your to-dos are never sent anywhere.
+- **No account, no tracking, no ads:** Auri sends no data about you or how you use it.
+- **Online for two things only:** The weather for your city, and the AI model when you choose to download it.
+- **Few permissions:** The microphone, and speech recognition on macOS 14 and 15. Auri asks only when you use voice input.
+
+## Uninstall
+
+Go to Settings › General › **Uninstall Auri…**. This removes Auri and all its data, including downloaded AI models. Moving Auri to the Trash does not remove its data.
