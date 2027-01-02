@@ -1,18 +1,16 @@
-# Auri for Mac
+# Auri (macOS)
 
-A to-do assistant that lives on your desktop. Tell Auri what you need to do, and she turns it into a clear task list and reminds you on time.
+Auri is a desktop to-do assistant for macOS. Type or say what you need to do, and she turns it into an organized list and reminds you before each deadline.
 
-**[⬇ Download Auri for Mac](https://github.com/tianley-prog/auri-releases/releases/latest/download/Auri.dmg)**
+**[⬇ Download for macOS](https://github.com/tianley-prog/auri-releases/releases/latest/download/Auri.dmg)**
 
 | | |
 |---|---|
-| Version | 1.0.0 |
-| Released | Dec 30, 2026 |
+| Latest version | 1.0.0 (Dec 30, 2026) |
 | File | `Auri.dmg`, 22 MB |
 | Requires | A Mac with Apple silicon (M1 or later), macOS 14 Sonoma or later |
+| Initial release | Dec 2, 2026 |
 | SHA-256 | `e9d596abac719ecaa65e89fc3514116622dea7bea2a9d48c2d45580f7ade0951` |
-
-[All versions](https://github.com/tianley-prog/auri-releases/releases)
 
 ## What Auri does
 
@@ -69,3 +67,8 @@ Quit Auri, open the new `Auri.dmg`, and drag **Auri** into **Applications** agai
 ## Uninstall
 
 Go to Settings › General › **Uninstall Auri…**. This removes Auri and all its data, including downloaded AI models. Moving Auri to the Trash does not remove its data.
+
+## Version history
+
+- **1.0.0** (Dec 30, 2026): First stable release. Signed and notarized by Apple. Auri can move herself to Applications, and completed to-dos open to show their details.
+- **0.1.0** (Dec 2, 2026): Early access. To-dos by typing or voice, automatic organizing, reminders, and AI that runs on your Mac.
